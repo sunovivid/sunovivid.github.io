@@ -11,7 +11,7 @@ theme: light
 _styles: |
   .post .post-header .post-tags, .post .post-header .post-meta { display:none; }
   .post .post-header, .ct { max-width: 45rem; margin-inline: auto; }
-  .post .post-header .post-title { font-size: clamp(2rem, 4.6vw, 2.75rem); line-height:1.12; letter-spacing:-.035em; text-wrap:balance; margin-bottom:.28em; }
+  .post .post-header .post-title { font-size: clamp(2rem, 4.6vw, 2.75rem); line-height:1.12; letter-spacing:-.035em; text-wrap:balance; margin-bottom:.7em; }
   .ct { --blue:#2563a6; --line:#d7e0ea; --muted:#536375; --ink:#20262c; color:var(--ink); font-size:1.09rem; font-weight:400; line-height:1.65; text-align:left; }
   .ct p { margin:0 0 1.06em; text-wrap:pretty; }
   .ct a { color:var(--blue); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.17em; }
@@ -96,14 +96,10 @@ _styles: |
   @media print {
     .ct .ct-sequence div { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
   }
-
-  .ct .ct-byline { margin:0 0 1.45em; font-size:.92em; line-height:1.5; color:var(--muted); }
 ---
 
 <div class="ct" markdown="0">
 <section>
-  <p class="ct-byline"><em>Written by Donghoon Ahn</em></p>
-
   <figure class="ct-sequence" role="img" aria-label="Successive predictions from a single sampling run. A pale patch across a brown dog’s muzzle develops into a row of teeth, but the mouth keeps its distorted shape.">
     <div></div><div></div><div></div><div></div><div></div>
   </figure>
